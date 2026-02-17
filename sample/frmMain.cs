@@ -12,6 +12,16 @@ namespace sample
         public static string AppID, AppPassword, UserID, UserPassword;
         public static string Organization, AddressLine10, AddressLine20, AddressLine30;
         public static string Phone, emailAddress, webSite, mailID, mailPassword, confirm;
+
+        private void frmMain_Load(object sender, EventArgs e)
+        {
+            sbr.Items[0].Text = "User ID->";
+            sbr.Items[1].Text = "|Database->";
+            sbr.Items[2].Text = "|Date->" + DateTime.Now.ToShortDateString();
+            sbr.Items[3].Text = "|RDBMS->SQLServer";
+
+        }
+
         public static string datasource, database, cnString;
         public static string strErrorLog;
         private bool blnConnected;
